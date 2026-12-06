@@ -1,0 +1,4285 @@
+{
+  "ok": true,
+  "generatedAt": "2026-12-06T14:42:51.710Z",
+  "scanMs": 81,
+  "kodaRoot": "../KODA-main",
+  "stats": {
+    "javaFiles": 280,
+    "loc": 18169,
+    "modules": 20,
+    "endpoints": 153,
+    "tables": 31,
+    "controllers": 24,
+    "services": 31,
+    "repositories": 29,
+    "pages": 21,
+    "tests": 12
+  },
+  "stack": {
+    "backend": {
+      "springBoot": "4.0.3",
+      "java": "21"
+    },
+    "frontend": {
+      "next": "16.1.6",
+      "react": "19.2.3",
+      "@mui/material": "^7.3.9",
+      "@mui/x-charts": "^8.28.0",
+      "axios": "^1.13.6"
+    }
+  },
+  "modules": [
+    {
+      "name": "product",
+      "files": 43,
+      "loc": 2750,
+      "kinds": {
+        "other": 1,
+        "controller": 4,
+        "dto": 16,
+        "model": 6,
+        "repository": 6,
+        "service": 5,
+        "serviceImpl": 5
+      }
+    },
+    {
+      "name": "order",
+      "files": 26,
+      "loc": 2434,
+      "kinds": {
+        "other": 2,
+        "controller": 1,
+        "dto": 10,
+        "model": 5,
+        "repository": 4,
+        "service": 3,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "cash",
+      "files": 36,
+      "loc": 2174,
+      "kinds": {
+        "other": 3,
+        "controller": 4,
+        "dto": 13,
+        "model": 5,
+        "repository": 5,
+        "service": 3,
+        "serviceImpl": 3
+      }
+    },
+    {
+      "name": "voucher",
+      "files": 31,
+      "loc": 1510,
+      "kinds": {
+        "controller": 2,
+        "dto": 6,
+        "integration": 6,
+        "model": 8,
+        "repository": 3,
+        "scheduler": 1,
+        "service": 3,
+        "serviceImpl": 2
+      }
+    },
+    {
+      "name": "report",
+      "files": 8,
+      "loc": 1196,
+      "kinds": {
+        "controller": 1,
+        "dto": 3,
+        "service": 2,
+        "serviceImpl": 2
+      }
+    },
+    {
+      "name": "role",
+      "files": 14,
+      "loc": 1168,
+      "kinds": {
+        "controller": 1,
+        "dto": 6,
+        "other": 1,
+        "model": 2,
+        "repository": 2,
+        "serviceImpl": 1,
+        "service": 1
+      }
+    },
+    {
+      "name": "user",
+      "files": 15,
+      "loc": 1082,
+      "kinds": {
+        "controller": 1,
+        "dto": 8,
+        "model": 1,
+        "repository": 1,
+        "service": 2,
+        "serviceImpl": 2
+      }
+    },
+    {
+      "name": "auth",
+      "files": 12,
+      "loc": 714,
+      "kinds": {
+        "controller": 1,
+        "other": 2,
+        "dto": 6,
+        "service": 3
+      }
+    },
+    {
+      "name": "salenote",
+      "files": 11,
+      "loc": 622,
+      "kinds": {
+        "controller": 1,
+        "dto": 4,
+        "model": 3,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "config",
+      "files": 9,
+      "loc": 610,
+      "kinds": {
+        "config": 6,
+        "controller": 1,
+        "security": 2
+      }
+    },
+    {
+      "name": "notification",
+      "files": 9,
+      "loc": 603,
+      "kinds": {
+        "controller": 1,
+        "dto": 2,
+        "model": 2,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1,
+        "other": 1
+      }
+    },
+    {
+      "name": "common",
+      "files": 10,
+      "loc": 577,
+      "kinds": {
+        "dto": 2,
+        "exception": 4,
+        "other": 4
+      }
+    },
+    {
+      "name": "category",
+      "files": 10,
+      "loc": 559,
+      "kinds": {
+        "controller": 1,
+        "dto": 5,
+        "model": 1,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "storeconfig",
+      "files": 10,
+      "loc": 533,
+      "kinds": {
+        "other": 1,
+        "controller": 1,
+        "dto": 4,
+        "model": 1,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "expense",
+      "files": 9,
+      "loc": 472,
+      "kinds": {
+        "controller": 1,
+        "dto": 3,
+        "model": 2,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "supplier",
+      "files": 7,
+      "loc": 363,
+      "kinds": {
+        "controller": 1,
+        "dto": 2,
+        "model": 1,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "employee",
+      "files": 7,
+      "loc": 361,
+      "kinds": {
+        "controller": 1,
+        "dto": 2,
+        "model": 1,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "dashboard",
+      "files": 7,
+      "loc": 283,
+      "kinds": {
+        "controller": 1,
+        "dto": 4,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "numbering",
+      "files": 5,
+      "loc": 134,
+      "kinds": {
+        "model": 2,
+        "repository": 1,
+        "service": 1,
+        "serviceImpl": 1
+      }
+    },
+    {
+      "name": "(raíz)",
+      "files": 1,
+      "loc": 24,
+      "kinds": {
+        "other": 1
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "A4DocumentPdfRenderer",
+      "module": "common",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/pdf/A4DocumentPdfRenderer.java",
+      "loc": 185
+    },
+    {
+      "name": "AdminChangePasswordDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/AdminChangePasswordDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "ApplicationConfig",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/application/ApplicationConfig.java",
+      "loc": 20
+    },
+    {
+      "name": "AuthController",
+      "module": "auth",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/controller/AuthController.java",
+      "loc": 161
+    },
+    {
+      "name": "AuthCookieNames",
+      "module": "auth",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/cookie/AuthCookieNames.java",
+      "loc": 12
+    },
+    {
+      "name": "AuthCookieService",
+      "module": "auth",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/cookie/AuthCookieService.java",
+      "loc": 90
+    },
+    {
+      "name": "AuthService",
+      "module": "auth",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/service/AuthService.java",
+      "loc": 144
+    },
+    {
+      "name": "AuthSessionResult",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/AuthSessionResult.java",
+      "loc": 9
+    },
+    {
+      "name": "BusinessRuleException",
+      "module": "common",
+      "kind": "exception",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/exception/BusinessRuleException.java",
+      "loc": 12
+    },
+    {
+      "name": "CashCloseRequestDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashCloseRequestDTO.java",
+      "loc": 25
+    },
+    {
+      "name": "CashCloseResponseDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashCloseResponseDTO.java",
+      "loc": 27
+    },
+    {
+      "name": "CashController",
+      "module": "cash",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/controller/CashController.java",
+      "loc": 236
+    },
+    {
+      "name": "CashInflow",
+      "module": "cash",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/model/CashInflow.java",
+      "loc": 43
+    },
+    {
+      "name": "CashInflowDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashInflowDTO.java",
+      "loc": 23
+    },
+    {
+      "name": "CashInflowRepository",
+      "module": "cash",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/repository/CashInflowRepository.java",
+      "loc": 30
+    },
+    {
+      "name": "CashOpening",
+      "module": "cash",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/model/CashOpening.java",
+      "loc": 61
+    },
+    {
+      "name": "CashOpeningController",
+      "module": "cash",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/controller/CashOpeningController.java",
+      "loc": 123
+    },
+    {
+      "name": "CashOpeningRepository",
+      "module": "cash",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/repository/CashOpeningRepository.java",
+      "loc": 113
+    },
+    {
+      "name": "CashOpeningService",
+      "module": "cash",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/CashOpeningService.java",
+      "loc": 44
+    },
+    {
+      "name": "CashOpeningServiceImpl",
+      "module": "cash",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/Impl/CashOpeningServiceImpl.java",
+      "loc": 249
+    },
+    {
+      "name": "CashOpenRequestDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashOpenRequestDTO.java",
+      "loc": 25
+    },
+    {
+      "name": "CashOutflow",
+      "module": "cash",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/model/CashOutflow.java",
+      "loc": 47
+    },
+    {
+      "name": "CashOutflowCreateDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashOutflowCreateDTO.java",
+      "loc": 32
+    },
+    {
+      "name": "CashOutflowDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashOutflowDTO.java",
+      "loc": 24
+    },
+    {
+      "name": "CashOutflowRepository",
+      "module": "cash",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/repository/CashOutflowRepository.java",
+      "loc": 34
+    },
+    {
+      "name": "CashRegister",
+      "module": "cash",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/model/CashRegister.java",
+      "loc": 41
+    },
+    {
+      "name": "CashRegisterBootstrap",
+      "module": "cash",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/bootstrap/CashRegisterBootstrap.java",
+      "loc": 53
+    },
+    {
+      "name": "CashRegisterController",
+      "module": "cash",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/controller/CashRegisterController.java",
+      "loc": 45
+    },
+    {
+      "name": "CashRegisterCreateDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashRegisterCreateDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "CashRegisterDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashRegisterDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "CashRegisterRepository",
+      "module": "cash",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/repository/CashRegisterRepository.java",
+      "loc": 20
+    },
+    {
+      "name": "CashRegisterService",
+      "module": "cash",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/CashRegisterService.java",
+      "loc": 14
+    },
+    {
+      "name": "CashRegisterServiceImpl",
+      "module": "cash",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/Impl/CashRegisterServiceImpl.java",
+      "loc": 46
+    },
+    {
+      "name": "CashService",
+      "module": "cash",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/CashService.java",
+      "loc": 41
+    },
+    {
+      "name": "CashServiceImpl",
+      "module": "cash",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/service/Impl/CashServiceImpl.java",
+      "loc": 393
+    },
+    {
+      "name": "CashSessionHistoryDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashSessionHistoryDTO.java",
+      "loc": 28
+    },
+    {
+      "name": "CashStatusResponseDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashStatusResponseDTO.java",
+      "loc": 27
+    },
+    {
+      "name": "CashSummaryResponseDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/CashSummaryResponseDTO.java",
+      "loc": 22
+    },
+    {
+      "name": "Category",
+      "module": "category",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/model/Category.java",
+      "loc": 44
+    },
+    {
+      "name": "CategoryController",
+      "module": "category",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/controller/CategoryController.java",
+      "loc": 126
+    },
+    {
+      "name": "CategoryCreateDTO",
+      "module": "category",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/dto/CategoryCreateDTO.java",
+      "loc": 23
+    },
+    {
+      "name": "CategoryDTO",
+      "module": "category",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/dto/CategoryDTO.java",
+      "loc": 28
+    },
+    {
+      "name": "CategoryPaginatedResponse",
+      "module": "category",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/dto/CategoryPaginatedResponse.java",
+      "loc": 13
+    },
+    {
+      "name": "CategoryRepository",
+      "module": "category",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/repository/CategoryRepository.java",
+      "loc": 30
+    },
+    {
+      "name": "CategoryService",
+      "module": "category",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/service/CategoryService.java",
+      "loc": 20
+    },
+    {
+      "name": "CategoryServiceImpl",
+      "module": "category",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/service/Impl/CategoryServiceImpl.java",
+      "loc": 236
+    },
+    {
+      "name": "CategoryUpdateDTO",
+      "module": "category",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/dto/CategoryUpdateDTO.java",
+      "loc": 22
+    },
+    {
+      "name": "CategoryUpdateStatusDTO",
+      "module": "category",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/category/dto/CategoryUpdateStatusDTO.java",
+      "loc": 17
+    },
+    {
+      "name": "ChangePasswordDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/ChangePasswordDTO.java",
+      "loc": 31
+    },
+    {
+      "name": "Color",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/Color.java",
+      "loc": 42
+    },
+    {
+      "name": "ColorController",
+      "module": "product",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/controller/ColorController.java",
+      "loc": 99
+    },
+    {
+      "name": "ColorCreateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ColorCreateDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "ColorDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ColorDTO.java",
+      "loc": 22
+    },
+    {
+      "name": "ColorRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/ColorRepository.java",
+      "loc": 16
+    },
+    {
+      "name": "ColorService",
+      "module": "product",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/ColorService.java",
+      "loc": 16
+    },
+    {
+      "name": "ColorServiceImpl",
+      "module": "product",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/Impl/ColorServiceImpl.java",
+      "loc": 113
+    },
+    {
+      "name": "ColorUpdateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ColorUpdateDTO.java",
+      "loc": 19
+    },
+    {
+      "name": "CorsConfig",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/cors/CorsConfig.java",
+      "loc": 42
+    },
+    {
+      "name": "CreateNotificationDTO",
+      "module": "notification",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/dto/CreateNotificationDTO.java",
+      "loc": 25
+    },
+    {
+      "name": "CreateUserDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/CreateUserDTO.java",
+      "loc": 38
+    },
+    {
+      "name": "CurrentUserService",
+      "module": "user",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/service/CurrentUserService.java",
+      "loc": 13
+    },
+    {
+      "name": "CurrentUserServiceImpl",
+      "module": "user",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/service/Impl/CurrentUserServiceImpl.java",
+      "loc": 34
+    },
+    {
+      "name": "CustomerDocType",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/CustomerDocType.java",
+      "loc": 24
+    },
+    {
+      "name": "DashboardController",
+      "module": "dashboard",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/controller/DashboardController.java",
+      "loc": 65
+    },
+    {
+      "name": "DashboardService",
+      "module": "dashboard",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/service/DashboardService.java",
+      "loc": 18
+    },
+    {
+      "name": "DashboardServiceImpl",
+      "module": "dashboard",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/service/impl/DashboardServiceImpl.java",
+      "loc": 121
+    },
+    {
+      "name": "DashboardSummaryDTO",
+      "module": "dashboard",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/dto/DashboardSummaryDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "DataInitializer",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/bootstrap/DataInitializer.java",
+      "loc": 67
+    },
+    {
+      "name": "DispatchRunResultDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/DispatchRunResultDTO.java",
+      "loc": 18
+    },
+    {
+      "name": "DispatchStatus",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/DispatchStatus.java",
+      "loc": 11
+    },
+    {
+      "name": "DocumentKind",
+      "module": "numbering",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/numbering/model/DocumentKind.java",
+      "loc": 28
+    },
+    {
+      "name": "DocumentNumberingService",
+      "module": "numbering",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/numbering/service/DocumentNumberingService.java",
+      "loc": 12
+    },
+    {
+      "name": "DocumentNumberingServiceImpl",
+      "module": "numbering",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/numbering/service/DocumentNumberingServiceImpl.java",
+      "loc": 35
+    },
+    {
+      "name": "DocumentSeries",
+      "module": "numbering",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/numbering/model/DocumentSeries.java",
+      "loc": 41
+    },
+    {
+      "name": "DocumentSeriesRepository",
+      "module": "numbering",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/numbering/repository/DocumentSeriesRepository.java",
+      "loc": 18
+    },
+    {
+      "name": "DuplicateResourceException",
+      "module": "common",
+      "kind": "exception",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/exception/DuplicateResourceException.java",
+      "loc": 8
+    },
+    {
+      "name": "Employee",
+      "module": "employee",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/model/Employee.java",
+      "loc": 62
+    },
+    {
+      "name": "EmployeeController",
+      "module": "employee",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/controller/EmployeeController.java",
+      "loc": 73
+    },
+    {
+      "name": "EmployeeDTO",
+      "module": "employee",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/dto/EmployeeDTO.java",
+      "loc": 29
+    },
+    {
+      "name": "EmployeeRepository",
+      "module": "employee",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/repository/EmployeeRepository.java",
+      "loc": 24
+    },
+    {
+      "name": "EmployeeRequestDTO",
+      "module": "employee",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/dto/EmployeeRequestDTO.java",
+      "loc": 43
+    },
+    {
+      "name": "EmployeeService",
+      "module": "employee",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/service/EmployeeService.java",
+      "loc": 20
+    },
+    {
+      "name": "EmployeeServiceImpl",
+      "module": "employee",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/employee/service/impl/EmployeeServiceImpl.java",
+      "loc": 110
+    },
+    {
+      "name": "EscPosPrintService",
+      "module": "order",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/service/EscPosPrintService.java",
+      "loc": 338
+    },
+    {
+      "name": "Expense",
+      "module": "expense",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/model/Expense.java",
+      "loc": 77
+    },
+    {
+      "name": "ExpenseCategory",
+      "module": "expense",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/model/ExpenseCategory.java",
+      "loc": 13
+    },
+    {
+      "name": "ExpenseController",
+      "module": "expense",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/controller/ExpenseController.java",
+      "loc": 86
+    },
+    {
+      "name": "ExpenseDTO",
+      "module": "expense",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/dto/ExpenseDTO.java",
+      "loc": 30
+    },
+    {
+      "name": "ExpensePageDTO",
+      "module": "expense",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/dto/ExpensePageDTO.java",
+      "loc": 23
+    },
+    {
+      "name": "ExpenseRepository",
+      "module": "expense",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/repository/ExpenseRepository.java",
+      "loc": 29
+    },
+    {
+      "name": "ExpenseRequestDTO",
+      "module": "expense",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/dto/ExpenseRequestDTO.java",
+      "loc": 39
+    },
+    {
+      "name": "ExpenseService",
+      "module": "expense",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/service/ExpenseService.java",
+      "loc": 26
+    },
+    {
+      "name": "ExpenseServiceImpl",
+      "module": "expense",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/expense/service/impl/ExpenseServiceImpl.java",
+      "loc": 149
+    },
+    {
+      "name": "FileUploadConfig",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/FileUploadConfig.java",
+      "loc": 44
+    },
+    {
+      "name": "FinancialReportDTO",
+      "module": "report",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/dto/FinancialReportDTO.java",
+      "loc": 31
+    },
+    {
+      "name": "FinancialReportService",
+      "module": "report",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/service/FinancialReportService.java",
+      "loc": 17
+    },
+    {
+      "name": "FinancialReportServiceImpl",
+      "module": "report",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/service/impl/FinancialReportServiceImpl.java",
+      "loc": 215
+    },
+    {
+      "name": "FinancialRowDTO",
+      "module": "report",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/dto/FinancialRowDTO.java",
+      "loc": 25
+    },
+    {
+      "name": "FiscalDispatch",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/FiscalDispatch.java",
+      "loc": 54
+    },
+    {
+      "name": "FiscalDispatchController",
+      "module": "voucher",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/controller/FiscalDispatchController.java",
+      "loc": 44
+    },
+    {
+      "name": "FiscalDispatchRepository",
+      "module": "voucher",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/repository/FiscalDispatchRepository.java",
+      "loc": 33
+    },
+    {
+      "name": "FiscalDispatchScheduler",
+      "module": "voucher",
+      "kind": "scheduler",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/scheduler/FiscalDispatchScheduler.java",
+      "loc": 32
+    },
+    {
+      "name": "FiscalDispatchService",
+      "module": "voucher",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/service/FiscalDispatchService.java",
+      "loc": 20
+    },
+    {
+      "name": "FiscalDispatchServiceImpl",
+      "module": "voucher",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/service/impl/FiscalDispatchServiceImpl.java",
+      "loc": 209
+    },
+    {
+      "name": "FiscalDispatchStatusDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/FiscalDispatchStatusDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "FiscalDocument",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/FiscalDocument.java",
+      "loc": 43
+    },
+    {
+      "name": "GlobalExceptionHandler",
+      "module": "common",
+      "kind": "exception",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/exception/GlobalExceptionHandler.java",
+      "loc": 173
+    },
+    {
+      "name": "HomeController",
+      "module": "config",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/controller/HomeController.java",
+      "loc": 13
+    },
+    {
+      "name": "JacksonConfig",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/jackson/JacksonConfig.java",
+      "loc": 111
+    },
+    {
+      "name": "JwtAuthenticationFilter",
+      "module": "config",
+      "kind": "security",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/security/JwtAuthenticationFilter.java",
+      "loc": 152
+    },
+    {
+      "name": "JwtService",
+      "module": "auth",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/service/JwtService.java",
+      "loc": 145
+    },
+    {
+      "name": "LoginRequest",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/LoginRequest.java",
+      "loc": 21
+    },
+    {
+      "name": "LoginResponse",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/LoginResponse.java",
+      "loc": 17
+    },
+    {
+      "name": "LogoutRequest",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/LogoutRequest.java",
+      "loc": 19
+    },
+    {
+      "name": "LowStockAlertDTO",
+      "module": "dashboard",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/dto/LowStockAlertDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "MessageResponse",
+      "module": "common",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/dto/MessageResponse.java",
+      "loc": 18
+    },
+    {
+      "name": "Notification",
+      "module": "notification",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/model/Notification.java",
+      "loc": 52
+    },
+    {
+      "name": "NotificationController",
+      "module": "notification",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/controller/NotificationController.java",
+      "loc": 110
+    },
+    {
+      "name": "NotificationDTO",
+      "module": "notification",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/dto/NotificationDTO.java",
+      "loc": 26
+    },
+    {
+      "name": "NotificationRepository",
+      "module": "notification",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/repository/NotificationRepository.java",
+      "loc": 29
+    },
+    {
+      "name": "NotificationService",
+      "module": "notification",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/service/NotificationService.java",
+      "loc": 40
+    },
+    {
+      "name": "NotificationServiceImpl",
+      "module": "notification",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/service/impl/NotificationServiceImpl.java",
+      "loc": 160
+    },
+    {
+      "name": "NotificationSseRegistry",
+      "module": "notification",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/sse/NotificationSseRegistry.java",
+      "loc": 152
+    },
+    {
+      "name": "NotificationType",
+      "module": "notification",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/notification/model/NotificationType.java",
+      "loc": 9
+    },
+    {
+      "name": "OpenApiConfig",
+      "module": "config",
+      "kind": "config",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/openapi/OpenApiConfig.java",
+      "loc": 52
+    },
+    {
+      "name": "Order",
+      "module": "order",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/model/Order.java",
+      "loc": 82
+    },
+    {
+      "name": "OrderController",
+      "module": "order",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/controller/OrderController.java",
+      "loc": 197
+    },
+    {
+      "name": "OrderCreateDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/OrderCreateDTO.java",
+      "loc": 40
+    },
+    {
+      "name": "OrderDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/OrderDTO.java",
+      "loc": 34
+    },
+    {
+      "name": "OrderItem",
+      "module": "order",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/model/OrderItem.java",
+      "loc": 56
+    },
+    {
+      "name": "OrderItemCreateDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/OrderItemCreateDTO.java",
+      "loc": 28
+    },
+    {
+      "name": "OrderItemDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/OrderItemDTO.java",
+      "loc": 33
+    },
+    {
+      "name": "OrderItemPurchasePriceBackfill",
+      "module": "order",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/bootstrap/OrderItemPurchasePriceBackfill.java",
+      "loc": 67
+    },
+    {
+      "name": "OrderItemRepository",
+      "module": "order",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/repository/OrderItemRepository.java",
+      "loc": 19
+    },
+    {
+      "name": "OrderItemSchemaMigration",
+      "module": "order",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/bootstrap/OrderItemSchemaMigration.java",
+      "loc": 32
+    },
+    {
+      "name": "OrderRepository",
+      "module": "order",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/repository/OrderRepository.java",
+      "loc": 81
+    },
+    {
+      "name": "OrderService",
+      "module": "order",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/service/OrderService.java",
+      "loc": 37
+    },
+    {
+      "name": "OrderServiceImpl",
+      "module": "order",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/service/Impl/OrderServiceImpl.java",
+      "loc": 632
+    },
+    {
+      "name": "OrderStatusUpdateDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/OrderStatusUpdateDTO.java",
+      "loc": 18
+    },
+    {
+      "name": "OutflowReason",
+      "module": "cash",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/model/OutflowReason.java",
+      "loc": 42
+    },
+    {
+      "name": "OutflowReasonBootstrap",
+      "module": "cash",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/bootstrap/OutflowReasonBootstrap.java",
+      "loc": 79
+    },
+    {
+      "name": "OutflowReasonConstants",
+      "module": "cash",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/OutflowReasonConstants.java",
+      "loc": 16
+    },
+    {
+      "name": "OutflowReasonController",
+      "module": "cash",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/controller/OutflowReasonController.java",
+      "loc": 69
+    },
+    {
+      "name": "OutflowReasonCreateDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/OutflowReasonCreateDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "OutflowReasonDTO",
+      "module": "cash",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/dto/OutflowReasonDTO.java",
+      "loc": 22
+    },
+    {
+      "name": "OutflowReasonRepository",
+      "module": "cash",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/cash/repository/OutflowReasonRepository.java",
+      "loc": 19
+    },
+    {
+      "name": "PaginatedResponse",
+      "module": "common",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/dto/PaginatedResponse.java",
+      "loc": 29
+    },
+    {
+      "name": "PaginationValidator",
+      "module": "common",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/util/PaginationValidator.java",
+      "loc": 64
+    },
+    {
+      "name": "Payment",
+      "module": "order",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/model/Payment.java",
+      "loc": 65
+    },
+    {
+      "name": "PaymentCreateDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/PaymentCreateDTO.java",
+      "loc": 25
+    },
+    {
+      "name": "PaymentDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/PaymentDTO.java",
+      "loc": 26
+    },
+    {
+      "name": "PaymentRepository",
+      "module": "order",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/repository/PaymentRepository.java",
+      "loc": 13
+    },
+    {
+      "name": "Permission",
+      "module": "role",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/model/Permission.java",
+      "loc": 44
+    },
+    {
+      "name": "PermissionDTO",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/PermissionDTO.java",
+      "loc": 44
+    },
+    {
+      "name": "PermissionI18nEs",
+      "module": "role",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/i18n/PermissionI18nEs.java",
+      "loc": 164
+    },
+    {
+      "name": "PermissionPaginatedResponse",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/PermissionPaginatedResponse.java",
+      "loc": 13
+    },
+    {
+      "name": "PermissionRepository",
+      "module": "role",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/repository/PermissionRepository.java",
+      "loc": 30
+    },
+    {
+      "name": "PeruDocumentValidator",
+      "module": "common",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/validation/PeruDocumentValidator.java",
+      "loc": 45
+    },
+    {
+      "name": "PrintableDocument",
+      "module": "common",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/pdf/PrintableDocument.java",
+      "loc": 35
+    },
+    {
+      "name": "PrinterTestDTO",
+      "module": "storeconfig",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/dto/PrinterTestDTO.java",
+      "loc": 16
+    },
+    {
+      "name": "Product",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/Product.java",
+      "loc": 66
+    },
+    {
+      "name": "ProductController",
+      "module": "product",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/controller/ProductController.java",
+      "loc": 152
+    },
+    {
+      "name": "ProductCreateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductCreateDTO.java",
+      "loc": 49
+    },
+    {
+      "name": "ProductDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductDTO.java",
+      "loc": 34
+    },
+    {
+      "name": "ProductImage",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/ProductImage.java",
+      "loc": 43
+    },
+    {
+      "name": "ProductImageDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductImageDTO.java",
+      "loc": 34
+    },
+    {
+      "name": "ProductImageRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/ProductImageRepository.java",
+      "loc": 14
+    },
+    {
+      "name": "ProductPaginatedResponse",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductPaginatedResponse.java",
+      "loc": 13
+    },
+    {
+      "name": "ProductReportRowDTO",
+      "module": "report",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/dto/ProductReportRowDTO.java",
+      "loc": 29
+    },
+    {
+      "name": "ProductRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/ProductRepository.java",
+      "loc": 43
+    },
+    {
+      "name": "ProductService",
+      "module": "product",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/ProductService.java",
+      "loc": 21
+    },
+    {
+      "name": "ProductServiceImpl",
+      "module": "product",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/Impl/ProductServiceImpl.java",
+      "loc": 303
+    },
+    {
+      "name": "ProductUpdateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductUpdateDTO.java",
+      "loc": 40
+    },
+    {
+      "name": "ProductUpdateStatusDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductUpdateStatusDTO.java",
+      "loc": 17
+    },
+    {
+      "name": "ProductVariant",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/ProductVariant.java",
+      "loc": 80
+    },
+    {
+      "name": "ProductVariantController",
+      "module": "product",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/controller/ProductVariantController.java",
+      "loc": 205
+    },
+    {
+      "name": "ProductVariantCreateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductVariantCreateDTO.java",
+      "loc": 50
+    },
+    {
+      "name": "ProductVariantDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductVariantDTO.java",
+      "loc": 37
+    },
+    {
+      "name": "ProductVariantRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/ProductVariantRepository.java",
+      "loc": 76
+    },
+    {
+      "name": "ProductVariantService",
+      "module": "product",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/ProductVariantService.java",
+      "loc": 26
+    },
+    {
+      "name": "ProductVariantServiceImpl",
+      "module": "product",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/Impl/ProductVariantServiceImpl.java",
+      "loc": 435
+    },
+    {
+      "name": "ProductVariantUpdateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/ProductVariantUpdateDTO.java",
+      "loc": 45
+    },
+    {
+      "name": "RefreshTokenRequest",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/RefreshTokenRequest.java",
+      "loc": 16
+    },
+    {
+      "name": "RegisterRequest",
+      "module": "auth",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/dto/RegisterRequest.java",
+      "loc": 29
+    },
+    {
+      "name": "RegisterSalesDTO",
+      "module": "dashboard",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/dto/RegisterSalesDTO.java",
+      "loc": 19
+    },
+    {
+      "name": "ReportController",
+      "module": "report",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/controller/ReportController.java",
+      "loc": 173
+    },
+    {
+      "name": "ReportService",
+      "module": "report",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/service/ReportService.java",
+      "loc": 33
+    },
+    {
+      "name": "ReportServiceImpl",
+      "module": "report",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/report/service/impl/ReportServiceImpl.java",
+      "loc": 673
+    },
+    {
+      "name": "ResourceNotFoundException",
+      "module": "common",
+      "kind": "exception",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/common/exception/ResourceNotFoundException.java",
+      "loc": 8
+    },
+    {
+      "name": "Role",
+      "module": "role",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/model/Role.java",
+      "loc": 54
+    },
+    {
+      "name": "RoleController",
+      "module": "role",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/controller/RoleController.java",
+      "loc": 236
+    },
+    {
+      "name": "RoleCreateUpdateDTO",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/RoleCreateUpdateDTO.java",
+      "loc": 30
+    },
+    {
+      "name": "RoleDTO",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/RoleDTO.java",
+      "loc": 41
+    },
+    {
+      "name": "RolePaginatedResponse",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/RolePaginatedResponse.java",
+      "loc": 13
+    },
+    {
+      "name": "RoleRepository",
+      "module": "role",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/repository/RoleRepository.java",
+      "loc": 34
+    },
+    {
+      "name": "RoleService",
+      "module": "role",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/service/RoleService.java",
+      "loc": 27
+    },
+    {
+      "name": "RoleServiceImpl",
+      "module": "role",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/service/Impl/RoleServiceImpl.java",
+      "loc": 417
+    },
+    {
+      "name": "RoleStatusDTO",
+      "module": "role",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/role/dto/RoleStatusDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "SaleDocumentType",
+      "module": "order",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/model/SaleDocumentType.java",
+      "loc": 11
+    },
+    {
+      "name": "SaleFormatter",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/SaleFormatter.java",
+      "loc": 38
+    },
+    {
+      "name": "SaleNote",
+      "module": "salenote",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/model/SaleNote.java",
+      "loc": 96
+    },
+    {
+      "name": "SaleNoteCancelDTO",
+      "module": "salenote",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/dto/SaleNoteCancelDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "SaleNoteController",
+      "module": "salenote",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/controller/SaleNoteController.java",
+      "loc": 94
+    },
+    {
+      "name": "SaleNoteCreateDTO",
+      "module": "salenote",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/dto/SaleNoteCreateDTO.java",
+      "loc": 28
+    },
+    {
+      "name": "SaleNoteDTO",
+      "module": "salenote",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/dto/SaleNoteDTO.java",
+      "loc": 50
+    },
+    {
+      "name": "SaleNoteItem",
+      "module": "salenote",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/model/SaleNoteItem.java",
+      "loc": 40
+    },
+    {
+      "name": "SaleNoteRepository",
+      "module": "salenote",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/repository/SaleNoteRepository.java",
+      "loc": 11
+    },
+    {
+      "name": "SaleNoteService",
+      "module": "salenote",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/service/SaleNoteService.java",
+      "loc": 27
+    },
+    {
+      "name": "SaleNoteServiceImpl",
+      "module": "salenote",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/service/impl/SaleNoteServiceImpl.java",
+      "loc": 225
+    },
+    {
+      "name": "SaleNoteStatus",
+      "module": "salenote",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/model/SaleNoteStatus.java",
+      "loc": 7
+    },
+    {
+      "name": "SaleNoteUpdateDTO",
+      "module": "salenote",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/salenote/dto/SaleNoteUpdateDTO.java",
+      "loc": 24
+    },
+    {
+      "name": "SaleReceiptService",
+      "module": "order",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/service/SaleReceiptService.java",
+      "loc": 453
+    },
+    {
+      "name": "SecurityConfig",
+      "module": "config",
+      "kind": "security",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/config/security/SecurityConfig.java",
+      "loc": 109
+    },
+    {
+      "name": "SellerSalesDTO",
+      "module": "dashboard",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/dashboard/dto/SellerSalesDTO.java",
+      "loc": 19
+    },
+    {
+      "name": "ShippingAddress",
+      "module": "order",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/model/ShippingAddress.java",
+      "loc": 52
+    },
+    {
+      "name": "ShippingAddressCreateDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/ShippingAddressCreateDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "ShippingAddressDTO",
+      "module": "order",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/dto/ShippingAddressDTO.java",
+      "loc": 24
+    },
+    {
+      "name": "ShippingAddressRepository",
+      "module": "order",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/order/repository/ShippingAddressRepository.java",
+      "loc": 12
+    },
+    {
+      "name": "SimulatedSunatGateway",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/SimulatedSunatGateway.java",
+      "loc": 61
+    },
+    {
+      "name": "Size",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/Size.java",
+      "loc": 39
+    },
+    {
+      "name": "SizeController",
+      "module": "product",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/controller/SizeController.java",
+      "loc": 99
+    },
+    {
+      "name": "SizeCreateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/SizeCreateDTO.java",
+      "loc": 17
+    },
+    {
+      "name": "SizeDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/SizeDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "SizeRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/SizeRepository.java",
+      "loc": 16
+    },
+    {
+      "name": "SizeService",
+      "module": "product",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/SizeService.java",
+      "loc": 16
+    },
+    {
+      "name": "SizeServiceImpl",
+      "module": "product",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/Impl/SizeServiceImpl.java",
+      "loc": 106
+    },
+    {
+      "name": "SizeUpdateDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/SizeUpdateDTO.java",
+      "loc": 15
+    },
+    {
+      "name": "StockMovement",
+      "module": "product",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/model/StockMovement.java",
+      "loc": 58
+    },
+    {
+      "name": "StockMovementCostBackfill",
+      "module": "product",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/bootstrap/StockMovementCostBackfill.java",
+      "loc": 62
+    },
+    {
+      "name": "StockMovementDTO",
+      "module": "product",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/dto/StockMovementDTO.java",
+      "loc": 27
+    },
+    {
+      "name": "StockMovementRepository",
+      "module": "product",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/repository/StockMovementRepository.java",
+      "loc": 18
+    },
+    {
+      "name": "StockMovementService",
+      "module": "product",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/StockMovementService.java",
+      "loc": 13
+    },
+    {
+      "name": "StockMovementServiceImpl",
+      "module": "product",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/product/service/Impl/StockMovementServiceImpl.java",
+      "loc": 112
+    },
+    {
+      "name": "StoreBackendApplication",
+      "module": "(raíz)",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/StoreBackendApplication.java",
+      "loc": 24
+    },
+    {
+      "name": "StoreConfig",
+      "module": "storeconfig",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/model/StoreConfig.java",
+      "loc": 74
+    },
+    {
+      "name": "StoreConfigBootstrap",
+      "module": "storeconfig",
+      "kind": "other",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/bootstrap/StoreConfigBootstrap.java",
+      "loc": 73
+    },
+    {
+      "name": "StoreConfigBrandingDTO",
+      "module": "storeconfig",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/dto/StoreConfigBrandingDTO.java",
+      "loc": 19
+    },
+    {
+      "name": "StoreConfigController",
+      "module": "storeconfig",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/controller/StoreConfigController.java",
+      "loc": 71
+    },
+    {
+      "name": "StoreConfigDTO",
+      "module": "storeconfig",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/dto/StoreConfigDTO.java",
+      "loc": 30
+    },
+    {
+      "name": "StoreConfigRepository",
+      "module": "storeconfig",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/repository/StoreConfigRepository.java",
+      "loc": 8
+    },
+    {
+      "name": "StoreConfigService",
+      "module": "storeconfig",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/service/StoreConfigService.java",
+      "loc": 18
+    },
+    {
+      "name": "StoreConfigServiceImpl",
+      "module": "storeconfig",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/service/impl/StoreConfigServiceImpl.java",
+      "loc": 182
+    },
+    {
+      "name": "StoreConfigUpdateDTO",
+      "module": "storeconfig",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/storeconfig/dto/StoreConfigUpdateDTO.java",
+      "loc": 42
+    },
+    {
+      "name": "SunatGateway",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/SunatGateway.java",
+      "loc": 19
+    },
+    {
+      "name": "SunatResponse",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/SunatResponse.java",
+      "loc": 6
+    },
+    {
+      "name": "SunatSimulator",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/SunatSimulator.java",
+      "loc": 9
+    },
+    {
+      "name": "SunatStatus",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/SunatStatus.java",
+      "loc": 12
+    },
+    {
+      "name": "SunatUnavailableException",
+      "module": "voucher",
+      "kind": "integration",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/integration/SunatUnavailableException.java",
+      "loc": 9
+    },
+    {
+      "name": "Supplier",
+      "module": "supplier",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/model/Supplier.java",
+      "loc": 59
+    },
+    {
+      "name": "SupplierController",
+      "module": "supplier",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/controller/SupplierController.java",
+      "loc": 73
+    },
+    {
+      "name": "SupplierDTO",
+      "module": "supplier",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/dto/SupplierDTO.java",
+      "loc": 26
+    },
+    {
+      "name": "SupplierRepository",
+      "module": "supplier",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/repository/SupplierRepository.java",
+      "loc": 23
+    },
+    {
+      "name": "SupplierRequestDTO",
+      "module": "supplier",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/dto/SupplierRequestDTO.java",
+      "loc": 35
+    },
+    {
+      "name": "SupplierService",
+      "module": "supplier",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/service/SupplierService.java",
+      "loc": 23
+    },
+    {
+      "name": "SupplierServiceImpl",
+      "module": "supplier",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/supplier/service/impl/SupplierServiceImpl.java",
+      "loc": 124
+    },
+    {
+      "name": "TokenBlacklistService",
+      "module": "auth",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/auth/service/TokenBlacklistService.java",
+      "loc": 51
+    },
+    {
+      "name": "UpdateProfileDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/UpdateProfileDTO.java",
+      "loc": 27
+    },
+    {
+      "name": "UpdateUserDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/UpdateUserDTO.java",
+      "loc": 28
+    },
+    {
+      "name": "User",
+      "module": "user",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/model/User.java",
+      "loc": 115
+    },
+    {
+      "name": "UserController",
+      "module": "user",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/controller/UserController.java",
+      "loc": 284
+    },
+    {
+      "name": "UserDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/UserDTO.java",
+      "loc": 48
+    },
+    {
+      "name": "UserPaginatedResponse",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/UserPaginatedResponse.java",
+      "loc": 13
+    },
+    {
+      "name": "UserRepository",
+      "module": "user",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/repository/UserRepository.java",
+      "loc": 42
+    },
+    {
+      "name": "UserService",
+      "module": "user",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/service/UserService.java",
+      "loc": 45
+    },
+    {
+      "name": "UserServiceImpl",
+      "module": "user",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/service/Impl/UserServiceImpl.java",
+      "loc": 322
+    },
+    {
+      "name": "UserStatusDTO",
+      "module": "user",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/user/dto/UserStatusDTO.java",
+      "loc": 21
+    },
+    {
+      "name": "Voucher",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/Voucher.java",
+      "loc": 126
+    },
+    {
+      "name": "VoucherCancelDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/VoucherCancelDTO.java",
+      "loc": 20
+    },
+    {
+      "name": "VoucherCancellation",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/VoucherCancellation.java",
+      "loc": 43
+    },
+    {
+      "name": "VoucherCancellationRepository",
+      "module": "voucher",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/repository/VoucherCancellationRepository.java",
+      "loc": 13
+    },
+    {
+      "name": "VoucherController",
+      "module": "voucher",
+      "kind": "controller",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/controller/VoucherController.java",
+      "loc": 109
+    },
+    {
+      "name": "VoucherCreateDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/VoucherCreateDTO.java",
+      "loc": 36
+    },
+    {
+      "name": "VoucherDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/VoucherDTO.java",
+      "loc": 56
+    },
+    {
+      "name": "VoucherItem",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/VoucherItem.java",
+      "loc": 41
+    },
+    {
+      "name": "VoucherItemDTO",
+      "module": "voucher",
+      "kind": "dto",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/dto/VoucherItemDTO.java",
+      "loc": 22
+    },
+    {
+      "name": "VoucherMapper",
+      "module": "voucher",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/service/impl/VoucherMapper.java",
+      "loc": 66
+    },
+    {
+      "name": "VoucherRepository",
+      "module": "voucher",
+      "kind": "repository",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/repository/VoucherRepository.java",
+      "loc": 18
+    },
+    {
+      "name": "VoucherService",
+      "module": "voucher",
+      "kind": "service",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/service/VoucherService.java",
+      "loc": 30
+    },
+    {
+      "name": "VoucherServiceImpl",
+      "module": "voucher",
+      "kind": "serviceImpl",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/service/impl/VoucherServiceImpl.java",
+      "loc": 298
+    },
+    {
+      "name": "VoucherStatus",
+      "module": "voucher",
+      "kind": "model",
+      "path": "store-backend/src/main/java/com/yisus/store_backend/voucher/model/VoucherStatus.java",
+      "loc": 8
+    }
+  ],
+  "endpoints": [
+    {
+      "controller": "AuthController",
+      "module": "auth",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "authority": "",
+      "summary": "",
+      "handler": "register"
+    },
+    {
+      "controller": "AuthController",
+      "module": "auth",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "authority": "",
+      "summary": "",
+      "handler": "login"
+    },
+    {
+      "controller": "AuthController",
+      "module": "auth",
+      "method": "POST",
+      "path": "/api/auth/refresh-token",
+      "authority": "",
+      "summary": "",
+      "handler": "refreshToken"
+    },
+    {
+      "controller": "AuthController",
+      "module": "auth",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "authority": "",
+      "summary": "",
+      "handler": "logout"
+    },
+    {
+      "controller": "AuthController",
+      "module": "auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "authority": "",
+      "summary": "Get current user profile",
+      "handler": "getCurrentUser"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/balance",
+      "authority": "cash.read",
+      "summary": "Get current balance",
+      "handler": "getCurrentBalance"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "PUT",
+      "path": "/api/cash/balance",
+      "authority": "cash.update",
+      "summary": "Adjust balance",
+      "handler": "adjustBalance"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/inflows",
+      "authority": "cash.read",
+      "summary": "Get all inflows",
+      "handler": "getAllInflows"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/inflows/range",
+      "authority": "cash.read",
+      "summary": "Get inflows by date range",
+      "handler": "getInflowsByDateRange"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/inflows/order/{orderId}",
+      "authority": "cash.create",
+      "summary": "Create inflow from order",
+      "handler": "createInflowFromOrder"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/outflows",
+      "authority": "cash.read",
+      "summary": "Get all outflows",
+      "handler": "getAllOutflows"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/outflows/range",
+      "authority": "cash.read",
+      "summary": "Get outflows by date range",
+      "handler": "getOutflowsByDateRange"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/outflows",
+      "authority": "cash.create",
+      "summary": "Create outflow",
+      "handler": "createOutflow"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/outflows/by-session",
+      "authority": "cash.read",
+      "summary": "Get outflows by session",
+      "handler": "getOutflowsBySession"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "DELETE",
+      "path": "/api/cash/outflows/{id}",
+      "authority": "cash.delete",
+      "summary": "Delete outflow",
+      "handler": "deleteOutflow"
+    },
+    {
+      "controller": "CashController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/reports/summary",
+      "authority": "cash.read",
+      "summary": "Get cash summary",
+      "handler": "getCashSummary"
+    },
+    {
+      "controller": "CashOpeningController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/opening/open",
+      "authority": "cash.create",
+      "summary": "Open cash register",
+      "handler": "open"
+    },
+    {
+      "controller": "CashOpeningController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/opening/status",
+      "authority": "cash.read",
+      "summary": "Estado de sesión por caja",
+      "handler": "status"
+    },
+    {
+      "controller": "CashOpeningController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/opening/close",
+      "authority": "cash.update",
+      "summary": "Close cash register",
+      "handler": "close"
+    },
+    {
+      "controller": "CashOpeningController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/opening/history",
+      "authority": "cash.read",
+      "summary": "Historial de sesiones",
+      "handler": "history"
+    },
+    {
+      "controller": "CashRegisterController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/registers",
+      "authority": "cash.read",
+      "summary": "Listar cajas",
+      "handler": "list"
+    },
+    {
+      "controller": "CashRegisterController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/registers",
+      "authority": "cash.create_register",
+      "summary": "Crear caja",
+      "handler": "create"
+    },
+    {
+      "controller": "OutflowReasonController",
+      "module": "cash",
+      "method": "POST",
+      "path": "/api/cash/outflow-reasons",
+      "authority": "cash.create",
+      "summary": "Create outflow reason",
+      "handler": "createOutflowReason"
+    },
+    {
+      "controller": "OutflowReasonController",
+      "module": "cash",
+      "method": "GET",
+      "path": "/api/cash/outflow-reasons",
+      "authority": "cash.read",
+      "summary": "Get all outflow reasons",
+      "handler": "getAllOutflowReasons"
+    },
+    {
+      "controller": "OutflowReasonController",
+      "module": "cash",
+      "method": "DELETE",
+      "path": "/api/cash/outflow-reasons/{id}",
+      "authority": "cash.delete",
+      "summary": "Delete outflow reason",
+      "handler": "deleteOutflowReason"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "GET",
+      "path": "/api/categories",
+      "authority": "categories.read",
+      "summary": "Get all categories",
+      "handler": "getAllCategories"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "GET",
+      "path": "/api/categories/{id}",
+      "authority": "categories.read",
+      "summary": "",
+      "handler": "getCategoryById"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "POST",
+      "path": "/api/categories",
+      "authority": "categories.create",
+      "summary": "",
+      "handler": "createCategory"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "PUT",
+      "path": "/api/categories/{id}",
+      "authority": "categories.update",
+      "summary": "",
+      "handler": "updateCategory"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "DELETE",
+      "path": "/api/categories/{id}",
+      "authority": "categories.delete",
+      "summary": "Delete category",
+      "handler": "deleteCategory"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "PATCH",
+      "path": "/api/categories/{id}/status",
+      "authority": "categories.update",
+      "summary": "",
+      "handler": "updateStatus"
+    },
+    {
+      "controller": "CategoryController",
+      "module": "category",
+      "method": "GET",
+      "path": "/api/categories/{id}/products",
+      "authority": "categories.read",
+      "summary": "Get all active products for a category",
+      "handler": "getCategoryProducts"
+    },
+    {
+      "controller": "HomeController",
+      "module": "config",
+      "method": "GET",
+      "path": "/api",
+      "authority": "",
+      "summary": "",
+      "handler": "home"
+    },
+    {
+      "controller": "DashboardController",
+      "module": "dashboard",
+      "method": "GET",
+      "path": "/api/dashboard/summary",
+      "authority": "dashboard.read",
+      "summary": "Resumen general: ventas hoy/mes, órdenes, sesiones y alertas de stock",
+      "handler": "getSummary"
+    },
+    {
+      "controller": "DashboardController",
+      "module": "dashboard",
+      "method": "GET",
+      "path": "/api/dashboard/sales-by-seller",
+      "authority": "dashboard.read",
+      "summary": "Ventas totales agrupadas por vendedor",
+      "handler": "getSalesBySeller"
+    },
+    {
+      "controller": "DashboardController",
+      "module": "dashboard",
+      "method": "GET",
+      "path": "/api/dashboard/sales-by-register",
+      "authority": "dashboard.read",
+      "summary": "Ventas totales agrupadas por caja",
+      "handler": "getSalesByRegister"
+    },
+    {
+      "controller": "DashboardController",
+      "module": "dashboard",
+      "method": "GET",
+      "path": "/api/dashboard/low-stock",
+      "authority": "dashboard.read",
+      "summary": "Variantes con stock igual o menor a 5 unidades",
+      "handler": "getLowStock"
+    },
+    {
+      "controller": "DashboardController",
+      "module": "dashboard",
+      "method": "GET",
+      "path": "/api/dashboard/stock-inputs",
+      "authority": "dashboard.read",
+      "summary": "Todos los ingresos de productos al almacén",
+      "handler": "getStockInputs"
+    },
+    {
+      "controller": "EmployeeController",
+      "module": "employee",
+      "method": "POST",
+      "path": "/api/employees",
+      "authority": "employees.create",
+      "summary": "Registrar personal",
+      "handler": "create"
+    },
+    {
+      "controller": "EmployeeController",
+      "module": "employee",
+      "method": "GET",
+      "path": "/api/employees",
+      "authority": "employees.read",
+      "summary": "Buscar personal",
+      "handler": "search"
+    },
+    {
+      "controller": "EmployeeController",
+      "module": "employee",
+      "method": "GET",
+      "path": "/api/employees/{id}",
+      "authority": "employees.read",
+      "summary": "",
+      "handler": "get"
+    },
+    {
+      "controller": "EmployeeController",
+      "module": "employee",
+      "method": "PUT",
+      "path": "/api/employees/{id}",
+      "authority": "employees.update",
+      "summary": "Editar personal",
+      "handler": "update"
+    },
+    {
+      "controller": "EmployeeController",
+      "module": "employee",
+      "method": "DELETE",
+      "path": "/api/employees/{id}",
+      "authority": "employees.delete",
+      "summary": "Eliminar personal",
+      "handler": "delete"
+    },
+    {
+      "controller": "ExpenseController",
+      "module": "expense",
+      "method": "POST",
+      "path": "/api/expenses",
+      "authority": "expenses.create",
+      "summary": "Registrar gasto",
+      "handler": "create"
+    },
+    {
+      "controller": "ExpenseController",
+      "module": "expense",
+      "method": "GET",
+      "path": "/api/expenses",
+      "authority": "expenses.read",
+      "summary": "Consultar gastos",
+      "handler": "search"
+    },
+    {
+      "controller": "ExpenseController",
+      "module": "expense",
+      "method": "GET",
+      "path": "/api/expenses/{id}",
+      "authority": "expenses.read",
+      "summary": "",
+      "handler": "get"
+    },
+    {
+      "controller": "ExpenseController",
+      "module": "expense",
+      "method": "PUT",
+      "path": "/api/expenses/{id}",
+      "authority": "expenses.update",
+      "summary": "Editar gasto",
+      "handler": "update"
+    },
+    {
+      "controller": "ExpenseController",
+      "module": "expense",
+      "method": "DELETE",
+      "path": "/api/expenses/{id}",
+      "authority": "expenses.delete",
+      "summary": "Eliminar gasto",
+      "handler": "delete"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "POST",
+      "path": "/api/notifications/stream/ticket",
+      "authority": "notifications.read",
+      "summary": "Obtener ticket efímero para conectar al stream SSE",
+      "handler": "createStreamTicket"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "GET",
+      "path": "/api/notifications/stream",
+      "authority": "",
+      "summary": "SSE stream de notificaciones en tiempo real (requiere ticket)",
+      "handler": "stream"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "GET",
+      "path": "/api/notifications/recent",
+      "authority": "notifications.read",
+      "summary": "Últimas 10 notificaciones para el dropdown del header",
+      "handler": "getRecent"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "GET",
+      "path": "/api/notifications",
+      "authority": "notifications.read",
+      "summary": "Lista paginada de notificaciones",
+      "handler": "getAll"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "GET",
+      "path": "/api/notifications/unread-count",
+      "authority": "notifications.read",
+      "summary": "Cantidad de notificaciones no leídas",
+      "handler": "getUnreadCount"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "PATCH",
+      "path": "/api/notifications/{id}/read",
+      "authority": "notifications.read",
+      "summary": "Marcar una notificación como leída",
+      "handler": "markAsRead"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "PATCH",
+      "path": "/api/notifications/read-all",
+      "authority": "notifications.read",
+      "summary": "Marcar todas las notificaciones como leídas",
+      "handler": "markAllAsRead"
+    },
+    {
+      "controller": "NotificationController",
+      "module": "notification",
+      "method": "DELETE",
+      "path": "/api/notifications/{id}",
+      "authority": "notifications.read",
+      "summary": "Eliminar una notificación",
+      "handler": "delete"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "POST",
+      "path": "/api/orders",
+      "authority": "orders.create",
+      "summary": "Create order",
+      "handler": "createOrder"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/without-document",
+      "authority": "orders.read",
+      "summary": "Ventas sin documento",
+      "handler": "getOrdersWithoutDocument"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/{id}",
+      "authority": "orders.read",
+      "summary": "Get order by ID",
+      "handler": "getOrderById"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/user/{userId}",
+      "authority": "orders.read",
+      "summary": "Get orders by user",
+      "handler": "getOrdersByUser"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/status/{status}",
+      "authority": "orders.read",
+      "summary": "Get orders by status",
+      "handler": "getOrdersByStatus"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders",
+      "authority": "orders.read",
+      "summary": "Get all orders",
+      "handler": "getAllOrders"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "PUT",
+      "path": "/api/orders/{id}/status",
+      "authority": "orders.update",
+      "summary": "Update order status",
+      "handler": "updateOrderStatus"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "PUT",
+      "path": "/api/orders/{id}/cancel",
+      "authority": "orders.update",
+      "summary": "Cancel order",
+      "handler": "cancelOrder"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/{id}/receipt",
+      "authority": "orders.read",
+      "summary": "Generate order receipt PDF",
+      "handler": "getOrderReceipt"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "GET",
+      "path": "/api/orders/by-session",
+      "authority": "orders.read",
+      "summary": "Get orders by cash session",
+      "handler": "getOrdersByCashSession"
+    },
+    {
+      "controller": "OrderController",
+      "module": "order",
+      "method": "POST",
+      "path": "/api/orders/{id}/print-direct",
+      "authority": "orders.read",
+      "summary": "Print order directly to ESC/POS thermal printer via TCP/IP",
+      "handler": "printOrderDirectly"
+    },
+    {
+      "controller": "ColorController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/colors",
+      "authority": "products.read",
+      "summary": "Get all colors",
+      "handler": "getAllColors"
+    },
+    {
+      "controller": "ColorController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/colors/{id}",
+      "authority": "products.read",
+      "summary": "Get color by ID",
+      "handler": "getColorById"
+    },
+    {
+      "controller": "ColorController",
+      "module": "product",
+      "method": "POST",
+      "path": "/api/colors",
+      "authority": "products.create",
+      "summary": "Create color",
+      "handler": "createColor"
+    },
+    {
+      "controller": "ColorController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/colors/{id}",
+      "authority": "products.update",
+      "summary": "Update color",
+      "handler": "updateColor"
+    },
+    {
+      "controller": "ColorController",
+      "module": "product",
+      "method": "DELETE",
+      "path": "/api/colors/{id}",
+      "authority": "products.delete",
+      "summary": "Delete color",
+      "handler": "deleteColor"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/products",
+      "authority": "products.read",
+      "summary": "Get all products",
+      "handler": "getAllProducts"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/products/{id}",
+      "authority": "products.read",
+      "summary": "",
+      "handler": "getProductById"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "POST",
+      "path": "/api/products",
+      "authority": "products.create",
+      "summary": "Create product",
+      "handler": "createProduct"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/products/{id}",
+      "authority": "products.update",
+      "summary": "",
+      "handler": "updateProduct"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "DELETE",
+      "path": "/api/products/{id}",
+      "authority": "products.delete",
+      "summary": "Delete product",
+      "handler": "deleteProduct"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "PATCH",
+      "path": "/api/products/{id}/status",
+      "authority": "products.update",
+      "summary": "",
+      "handler": "updateProductStatus"
+    },
+    {
+      "controller": "ProductController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/products/{id}/stock-movements",
+      "authority": "products.read",
+      "summary": "Get stock movements by product ID",
+      "handler": "getStockMovementsByProductId"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/product-variants/product/{productId}",
+      "authority": "products.read",
+      "summary": "Get variants by product",
+      "handler": "getVariantsByProductId"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/product-variants/low-stock",
+      "authority": "products.read",
+      "summary": "Get low stock variants",
+      "handler": "getLowStockVariants"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/product-variants/{id}",
+      "authority": "products.read",
+      "summary": "Get variant by ID",
+      "handler": "getProductVariantById"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "POST",
+      "path": "/api/product-variants",
+      "authority": "products.create",
+      "summary": "Create product variant",
+      "handler": "createProductVariant"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/product-variants/{id}",
+      "authority": "products.update",
+      "summary": "Update product variant",
+      "handler": "updateProductVariant"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/product-variants/{id}/stock",
+      "authority": "products.update",
+      "summary": "Update variant stock",
+      "handler": "updateStock"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/product-variants/{id}/stock/add",
+      "authority": "products.update",
+      "summary": "Add stock to variant",
+      "handler": "addStock"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/product-variants/{id}/stock/subtract",
+      "authority": "products.update",
+      "summary": "Subtract stock from variant",
+      "handler": "subtractStock"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "DELETE",
+      "path": "/api/product-variants/{id}",
+      "authority": "products.delete",
+      "summary": "Delete product variant",
+      "handler": "deleteProductVariant"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "POST",
+      "path": "/api/product-variants/{id}/images",
+      "authority": "products.update",
+      "summary": "Upload variant images",
+      "handler": "uploadVariantImages"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "DELETE",
+      "path": "/api/product-variants/images/{imageId}",
+      "authority": "products.update",
+      "summary": "Delete variant image",
+      "handler": "deleteVariantImage"
+    },
+    {
+      "controller": "ProductVariantController",
+      "module": "product",
+      "method": "PATCH",
+      "path": "/api/product-variants/images/{imageId}/main",
+      "authority": "products.update",
+      "summary": "Set main variant image",
+      "handler": "setMainVariantImage"
+    },
+    {
+      "controller": "SizeController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/sizes",
+      "authority": "products.read",
+      "summary": "Get all sizes",
+      "handler": "getAllSizes"
+    },
+    {
+      "controller": "SizeController",
+      "module": "product",
+      "method": "GET",
+      "path": "/api/sizes/{id}",
+      "authority": "products.read",
+      "summary": "Get size by ID",
+      "handler": "getSizeById"
+    },
+    {
+      "controller": "SizeController",
+      "module": "product",
+      "method": "POST",
+      "path": "/api/sizes",
+      "authority": "products.create",
+      "summary": "Create size",
+      "handler": "createSize"
+    },
+    {
+      "controller": "SizeController",
+      "module": "product",
+      "method": "PUT",
+      "path": "/api/sizes/{id}",
+      "authority": "products.update",
+      "summary": "Update size",
+      "handler": "updateSize"
+    },
+    {
+      "controller": "SizeController",
+      "module": "product",
+      "method": "DELETE",
+      "path": "/api/sizes/{id}",
+      "authority": "products.delete",
+      "summary": "Delete size",
+      "handler": "deleteSize"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/cash-sessions",
+      "authority": "cash.read",
+      "summary": "Lista de sesiones de caja para reporte",
+      "handler": "getCashSessions"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/cash-sessions/pdf",
+      "authority": "cash.read",
+      "summary": "Exportar historial de caja en PDF (A4)",
+      "handler": "getCashSessionsPdf"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/products",
+      "authority": "products.read",
+      "summary": "Lista de productos con stock para reporte",
+      "handler": "getProducts"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/products/pdf",
+      "authority": "products.read",
+      "summary": "Exportar productos y stock en PDF (A4)",
+      "handler": "getProductsPdf"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/financial/monthly",
+      "authority": "reports.read",
+      "summary": "Reporte mensual de ingresos y egresos (ESP-010-1)",
+      "handler": "financialMonthly"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/financial/monthly/pdf",
+      "authority": "reports.read",
+      "summary": "Exportar reporte mensual en PDF",
+      "handler": "financialMonthlyPdf"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/financial/annual",
+      "authority": "reports.read",
+      "summary": "Reporte anual consolidado con crecimiento mensual (ESP-010-2 / ESP-010-3)",
+      "handler": "financialAnnual"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/financial/annual/pdf",
+      "authority": "reports.read",
+      "summary": "Exportar reporte anual en PDF",
+      "handler": "financialAnnualPdf"
+    },
+    {
+      "controller": "ReportController",
+      "module": "report",
+      "method": "GET",
+      "path": "/api/reports/financial/range",
+      "authority": "reports.read",
+      "summary": "Ventas y gastos por día en un rango de fechas (ESP-010-4 / ESP-010-5)",
+      "handler": "financialRange"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "POST",
+      "path": "/api/roles",
+      "authority": "roles.create",
+      "summary": "Create a new role",
+      "handler": "createRole"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "PUT",
+      "path": "/api/roles/{id}",
+      "authority": "roles.update",
+      "summary": "",
+      "handler": "updateRole"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "DELETE",
+      "path": "/api/roles/{id}",
+      "authority": "roles.delete",
+      "summary": "Delete a role by ID",
+      "handler": "deleteRole"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "PATCH",
+      "path": "/api/roles/{id}/status",
+      "authority": "roles.update",
+      "summary": "Update role status",
+      "handler": "updateRoleStatus"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "GET",
+      "path": "/api/roles/{id}",
+      "authority": "roles.read",
+      "summary": "Get a role by ID",
+      "handler": "getRoleById"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "GET",
+      "path": "/api/roles",
+      "authority": "roles.read",
+      "summary": "",
+      "handler": "getAllRoles"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "GET",
+      "path": "/api/roles/permissions",
+      "authority": "roles.read",
+      "summary": "List all permissions",
+      "handler": "getAllPermissions"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "GET",
+      "path": "/api/roles/permissions/module/{module}",
+      "authority": "roles.read",
+      "summary": "List permissions by module",
+      "handler": "getPermissionsByModule"
+    },
+    {
+      "controller": "RoleController",
+      "module": "role",
+      "method": "GET",
+      "path": "/api/roles/permissions/group",
+      "authority": "roles.read",
+      "summary": "List permissions grouped by module",
+      "handler": "getPermissionsGroupedByModule"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "POST",
+      "path": "/api/sale-notes",
+      "authority": "sale_notes.create",
+      "summary": "Registrar nota de venta sobre una venta",
+      "handler": "create"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "GET",
+      "path": "/api/sale-notes",
+      "authority": "sale_notes.read",
+      "summary": "Consultar notas de venta",
+      "handler": "search"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "GET",
+      "path": "/api/sale-notes/{id}",
+      "authority": "sale_notes.read",
+      "summary": "",
+      "handler": "get"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "PUT",
+      "path": "/api/sale-notes/{id}",
+      "authority": "sale_notes.update",
+      "summary": "Editar nota de venta (cliente, documento, observación)",
+      "handler": "update"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "POST",
+      "path": "/api/sale-notes/{id}/cancel",
+      "authority": "sale_notes.delete",
+      "summary": "Anular nota de venta",
+      "handler": "cancel"
+    },
+    {
+      "controller": "SaleNoteController",
+      "module": "salenote",
+      "method": "GET",
+      "path": "/api/sale-notes/{id}/pdf",
+      "authority": "sale_notes.read",
+      "summary": "PDF A4 de la nota de venta",
+      "handler": "pdf"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "GET",
+      "path": "/api/store-config",
+      "authority": "settings.read",
+      "summary": "Obtener configuración de la tienda",
+      "handler": "getConfig"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "PUT",
+      "path": "/api/store-config",
+      "authority": "settings.update",
+      "summary": "Actualizar configuración de la tienda",
+      "handler": "updateConfig"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "GET",
+      "path": "/api/store-config/branding",
+      "authority": "isAuthenticated()",
+      "summary": "Obtener nombre y logo de la tienda (acceso general autenticado)",
+      "handler": "getBranding"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "POST",
+      "path": "/api/store-config/logo",
+      "authority": "settings.update",
+      "summary": "Subir o reemplazar el logo de la tienda",
+      "handler": "uploadLogo"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "DELETE",
+      "path": "/api/store-config/logo",
+      "authority": "settings.update",
+      "summary": "Eliminar el logo de la tienda",
+      "handler": "deleteLogo"
+    },
+    {
+      "controller": "StoreConfigController",
+      "module": "storeconfig",
+      "method": "POST",
+      "path": "/api/store-config/printer/test",
+      "authority": "settings.update",
+      "summary": "Probar la conexión con la ticketera TCP/IP",
+      "handler": "testPrinterConnection"
+    },
+    {
+      "controller": "SupplierController",
+      "module": "supplier",
+      "method": "POST",
+      "path": "/api/suppliers",
+      "authority": "suppliers.create",
+      "summary": "Registrar proveedor",
+      "handler": "create"
+    },
+    {
+      "controller": "SupplierController",
+      "module": "supplier",
+      "method": "GET",
+      "path": "/api/suppliers",
+      "authority": "suppliers.read",
+      "summary": "Buscar proveedores",
+      "handler": "search"
+    },
+    {
+      "controller": "SupplierController",
+      "module": "supplier",
+      "method": "GET",
+      "path": "/api/suppliers/{id}",
+      "authority": "suppliers.read",
+      "summary": "",
+      "handler": "get"
+    },
+    {
+      "controller": "SupplierController",
+      "module": "supplier",
+      "method": "PUT",
+      "path": "/api/suppliers/{id}",
+      "authority": "suppliers.update",
+      "summary": "Editar proveedor",
+      "handler": "update"
+    },
+    {
+      "controller": "SupplierController",
+      "module": "supplier",
+      "method": "DELETE",
+      "path": "/api/suppliers/{id}",
+      "authority": "suppliers.delete",
+      "summary": "Eliminar proveedor",
+      "handler": "delete"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "GET",
+      "path": "/api/users/profile",
+      "authority": "",
+      "summary": "",
+      "handler": "getUserProfile"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "GET",
+      "path": "/api/users",
+      "authority": "users.read",
+      "summary": "",
+      "handler": "getAllUsers"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "GET",
+      "path": "/api/users/{id}",
+      "authority": "users.read",
+      "summary": "",
+      "handler": "getUserById"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "POST",
+      "path": "/api/users",
+      "authority": "users.create",
+      "summary": "",
+      "handler": "createUser"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "PUT",
+      "path": "/api/users/{id}",
+      "authority": "users.update",
+      "summary": "",
+      "handler": "updateUser"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "DELETE",
+      "path": "/api/users/{id}",
+      "authority": "users.delete",
+      "summary": "",
+      "handler": "deleteUser"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "PATCH",
+      "path": "/api/users/{id}/status",
+      "authority": "users.update",
+      "summary": "",
+      "handler": "updateUserStatus"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "PUT",
+      "path": "/api/users/profile",
+      "authority": "",
+      "summary": "",
+      "handler": "updateProfile"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "POST",
+      "path": "/api/users/profile/avatar",
+      "authority": "",
+      "summary": "",
+      "handler": "uploadAvatar"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "DELETE",
+      "path": "/api/users/profile/avatar",
+      "authority": "",
+      "summary": "",
+      "handler": "deleteAvatar"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "PATCH",
+      "path": "/api/users/{id}/password",
+      "authority": "users.change_password",
+      "summary": "",
+      "handler": "adminChangePassword"
+    },
+    {
+      "controller": "UserController",
+      "module": "user",
+      "method": "POST",
+      "path": "/api/users/profile/change-password",
+      "authority": "",
+      "summary": "",
+      "handler": "changePassword"
+    },
+    {
+      "controller": "FiscalDispatchController",
+      "module": "voucher",
+      "method": "GET",
+      "path": "/api/fiscal-dispatch/status",
+      "authority": "vouchers.read",
+      "summary": "Estado de la cola de envío y del adaptador SUNAT",
+      "handler": "status"
+    },
+    {
+      "controller": "FiscalDispatchController",
+      "module": "voucher",
+      "method": "POST",
+      "path": "/api/fiscal-dispatch/process",
+      "authority": "vouchers.create",
+      "summary": "Procesar pendientes ahora",
+      "handler": "process"
+    },
+    {
+      "controller": "FiscalDispatchController",
+      "module": "voucher",
+      "method": "PUT",
+      "path": "/api/fiscal-dispatch/simulator",
+      "authority": "settings.update",
+      "summary": "Simular caída/recuperación de SUNAT",
+      "handler": "simulator"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "POST",
+      "path": "/api/vouchers",
+      "authority": "vouchers.create",
+      "summary": "Emitir comprobante",
+      "handler": "issue"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "GET",
+      "path": "/api/vouchers",
+      "authority": "vouchers.read",
+      "summary": "Consultar comprobantes",
+      "handler": "search"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "GET",
+      "path": "/api/vouchers/{id}",
+      "authority": "vouchers.read",
+      "summary": "Detalle de comprobante",
+      "handler": "get"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "GET",
+      "path": "/api/vouchers/by-order/{orderId}",
+      "authority": "vouchers.read",
+      "summary": "Comprobantes de una venta",
+      "handler": "byOrder"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "POST",
+      "path": "/api/vouchers/{id}/cancel",
+      "authority": "vouchers.cancel",
+      "summary": "Anular comprobante",
+      "handler": "cancel"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "GET",
+      "path": "/api/vouchers/{id}/pdf",
+      "authority": "vouchers.read",
+      "summary": "PDF A4 del comprobante",
+      "handler": "pdf"
+    },
+    {
+      "controller": "VoucherController",
+      "module": "voucher",
+      "method": "POST",
+      "path": "/api/vouchers/{id}/retry",
+      "authority": "vouchers.create",
+      "summary": "Reintentar envío a SUNAT ahora",
+      "handler": "retry"
+    }
+  ],
+  "tables": [
+    {
+      "table": "cash_inflows",
+      "entity": "CashInflow",
+      "module": "cash",
+      "versioned": false
+    },
+    {
+      "table": "cash_openings",
+      "entity": "CashOpening",
+      "module": "cash",
+      "versioned": false
+    },
+    {
+      "table": "cash_outflows",
+      "entity": "CashOutflow",
+      "module": "cash",
+      "versioned": false
+    },
+    {
+      "table": "cash_register",
+      "entity": "CashRegister",
+      "module": "cash",
+      "versioned": false
+    },
+    {
+      "table": "categories",
+      "entity": "Category",
+      "module": "category",
+      "versioned": false
+    },
+    {
+      "table": "colors",
+      "entity": "Color",
+      "module": "product",
+      "versioned": false
+    },
+    {
+      "table": "notifications",
+      "entity": "Notification",
+      "module": "notification",
+      "versioned": false
+    },
+    {
+      "table": "order_items",
+      "entity": "OrderItem",
+      "module": "order",
+      "versioned": false
+    },
+    {
+      "table": "orders",
+      "entity": "Order",
+      "module": "order",
+      "versioned": false
+    },
+    {
+      "table": "outflow_reasons",
+      "entity": "OutflowReason",
+      "module": "cash",
+      "versioned": false
+    },
+    {
+      "table": "payments",
+      "entity": "Payment",
+      "module": "order",
+      "versioned": false
+    },
+    {
+      "table": "permissions",
+      "entity": "Permission",
+      "module": "role",
+      "versioned": false
+    },
+    {
+      "table": "product_images",
+      "entity": "ProductImage",
+      "module": "product",
+      "versioned": false
+    },
+    {
+      "table": "product_variants",
+      "entity": "ProductVariant",
+      "module": "product",
+      "versioned": true
+    },
+    {
+      "table": "products",
+      "entity": "Product",
+      "module": "product",
+      "versioned": false
+    },
+    {
+      "table": "roles",
+      "entity": "Role",
+      "module": "role",
+      "versioned": false
+    },
+    {
+      "table": "shipping_addresses",
+      "entity": "ShippingAddress",
+      "module": "order",
+      "versioned": false
+    },
+    {
+      "table": "sizes",
+      "entity": "Size",
+      "module": "product",
+      "versioned": false
+    },
+    {
+      "table": "stock_movements",
+      "entity": "StockMovement",
+      "module": "product",
+      "versioned": false
+    },
+    {
+      "table": "store_config",
+      "entity": "StoreConfig",
+      "module": "storeconfig",
+      "versioned": false
+    },
+    {
+      "table": "tb_cola_envio_comprobantes",
+      "entity": "FiscalDispatch",
+      "module": "voucher",
+      "versioned": false
+    },
+    {
+      "table": "tb_comprobantes",
+      "entity": "Voucher",
+      "module": "voucher",
+      "versioned": false
+    },
+    {
+      "table": "tb_comprobantes_anulaciones",
+      "entity": "VoucherCancellation",
+      "module": "voucher",
+      "versioned": false
+    },
+    {
+      "table": "tb_comprobantes_detalles",
+      "entity": "VoucherItem",
+      "module": "voucher",
+      "versioned": false
+    },
+    {
+      "table": "tb_detalle_notas_venta",
+      "entity": "SaleNoteItem",
+      "module": "salenote",
+      "versioned": false
+    },
+    {
+      "table": "tb_gastos",
+      "entity": "Expense",
+      "module": "expense",
+      "versioned": false
+    },
+    {
+      "table": "tb_notas_venta",
+      "entity": "SaleNote",
+      "module": "salenote",
+      "versioned": false
+    },
+    {
+      "table": "tb_personal",
+      "entity": "Employee",
+      "module": "employee",
+      "versioned": false
+    },
+    {
+      "table": "tb_proveedores",
+      "entity": "Supplier",
+      "module": "supplier",
+      "versioned": false
+    },
+    {
+      "table": "tb_series_documentos",
+      "entity": "DocumentSeries",
+      "module": "numbering",
+      "versioned": false
+    },
+    {
+      "table": "users",
+      "entity": "User",
+      "module": "user",
+      "versioned": false
+    }
+  ],
+  "deps": {
+    "auth": {
+      "user": 8,
+      "role": 2
+    },
+    "cash": {
+      "common": 4,
+      "order": 6
+    },
+    "category": {
+      "common": 6,
+      "product": 4
+    },
+    "config": {
+      "user": 3,
+      "role": 3,
+      "auth": 3
+    },
+    "dashboard": {
+      "product": 7,
+      "cash": 1,
+      "order": 1
+    },
+    "employee": {
+      "common": 5
+    },
+    "expense": {
+      "common": 5,
+      "user": 2,
+      "supplier": 2
+    },
+    "notification": {
+      "user": 4
+    },
+    "order": {
+      "product": 11,
+      "common": 3,
+      "cash": 6,
+      "user": 4,
+      "storeconfig": 4,
+      "notification": 2
+    },
+    "product": {
+      "common": 8,
+      "category": 3,
+      "user": 3
+    },
+    "report": {
+      "cash": 7,
+      "common": 3,
+      "expense": 1,
+      "order": 4,
+      "storeconfig": 2,
+      "product": 4
+    },
+    "role": {
+      "common": 5,
+      "user": 1
+    },
+    "salenote": {
+      "common": 6,
+      "user": 2,
+      "numbering": 2,
+      "order": 6,
+      "storeconfig": 2
+    },
+    "supplier": {
+      "common": 7
+    },
+    "user": {
+      "auth": 2,
+      "common": 4,
+      "role": 4
+    },
+    "voucher": {
+      "common": 10,
+      "numbering": 8,
+      "user": 3,
+      "order": 6,
+      "storeconfig": 2
+    }
+  },
+  "rules": [
+    {
+      "id": "controllersDoNotAccessRepositoriesDirectly",
+      "title": "Los controladores no acceden a repositorios",
+      "detail": "Presentación/aplicación → datos sin pasar por negocio sería un salto de capa.",
+      "requirement": "Estilo por capas",
+      "checked": 24,
+      "violations": [],
+      "passed": true
+    },
+    {
+      "id": "internalControlRecordsNeverReachSunat",
+      "title": "Registros de control interno nunca llegan a SUNAT",
+      "detail": "Los módulos salenote, expense, supplier, employee, report no importan nada de voucher.",
+      "requirement": "RNF-009 · RNF-010",
+      "checked": 42,
+      "violations": [],
+      "passed": true
+    },
+    {
+      "id": "sunatPortIsOnlyUsedInsideVoucherModule",
+      "title": "El puerto SUNAT solo se usa dentro de voucher",
+      "detail": "voucher.integration (SunatGateway y adaptadores) es privado del módulo de comprobantes.",
+      "requirement": "Puerto / adaptador",
+      "checked": 249,
+      "violations": [],
+      "passed": true
+    }
+  ],
+  "config": {
+    "sunat": {
+      "mode": {
+        "env": "SUNAT_MODE",
+        "value": "simulated"
+      },
+      "simulated.available": {
+        "env": "SUNAT_SIMULATED_AVAILABLE",
+        "value": "true"
+      },
+      "dispatch-enabled": {
+        "env": "SUNAT_DISPATCH_ENABLED",
+        "value": "true"
+      },
+      "dispatch-interval-ms": {
+        "env": "SUNAT_DISPATCH_INTERVAL_MS",
+        "value": "15000"
+      },
+      "dispatch-initial-delay-ms": {
+        "value": "10000"
+      },
+      "retry.base-seconds": {
+        "env": "SUNAT_RETRY_BASE_SECONDS",
+        "value": "30"
+      },
+      "retry.max-seconds": {
+        "env": "SUNAT_RETRY_MAX_SECONDS",
+        "value": "1800"
+      },
+      "retry.batch-size": {
+        "value": "20"
+      }
+    },
+    "branch": {
+      "code": {
+        "env": "APP_BRANCH_CODE",
+        "value": "SEDE-A"
+      },
+      "name": {
+        "env": "APP_BRANCH_NAME",
+        "value": "Titon - Local A"
+      },
+      "ruc": {
+        "env": "APP_BRANCH_RUC",
+        "value": ""
+      },
+      "business-name": {
+        "env": "APP_BRANCH_BUSINESS_NAME",
+        "value": ""
+      },
+      "invoice-series": {
+        "env": "APP_BRANCH_INVOICE_SERIES",
+        "value": "F001"
+      },
+      "receipt-series": {
+        "env": "APP_BRANCH_RECEIPT_SERIES",
+        "value": "B001"
+      },
+      "sale-note-series": {
+        "env": "APP_BRANCH_SALE_NOTE_SERIES",
+        "value": "NV01"
+      }
+    }
+  },
+  "pages": [
+    {
+      "route": "/",
+      "group": "público",
+      "file": "store-frontend/src/app/page.tsx"
+    },
+    {
+      "route": "/cash",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/cash/page.tsx"
+    },
+    {
+      "route": "/categories",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/categories/page.tsx"
+    },
+    {
+      "route": "/categories/[id]",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/categories/[id]/page.tsx"
+    },
+    {
+      "route": "/coming-soon",
+      "group": "público",
+      "file": "store-frontend/src/app/coming-soon/page.tsx"
+    },
+    {
+      "route": "/dashboard",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/dashboard/page.tsx"
+    },
+    {
+      "route": "/employees",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/employees/page.tsx"
+    },
+    {
+      "route": "/expenses",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/expenses/page.tsx"
+    },
+    {
+      "route": "/login",
+      "group": "auth",
+      "file": "store-frontend/src/app/(auth)/login/page.tsx"
+    },
+    {
+      "route": "/notifications",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/notifications/page.tsx"
+    },
+    {
+      "route": "/products",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/products/page.tsx"
+    },
+    {
+      "route": "/products/[id]",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/products/[id]/page.tsx"
+    },
+    {
+      "route": "/register",
+      "group": "auth",
+      "file": "store-frontend/src/app/(auth)/register/page.tsx"
+    },
+    {
+      "route": "/reports",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/reports/page.tsx"
+    },
+    {
+      "route": "/roles",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/roles/page.tsx"
+    },
+    {
+      "route": "/sale-notes",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/sale-notes/page.tsx"
+    },
+    {
+      "route": "/sales",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/sales/page.tsx"
+    },
+    {
+      "route": "/settings",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/settings/page.tsx"
+    },
+    {
+      "route": "/suppliers",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/suppliers/page.tsx"
+    },
+    {
+      "route": "/users",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/users/page.tsx"
+    },
+    {
+      "route": "/vouchers",
+      "group": "dashboard",
+      "file": "store-frontend/src/app/(dashboard)/vouchers/page.tsx"
+    }
+  ],
+  "compose": [
+    {
+      "name": "proxy-a",
+      "image": "caddy:2.8-alpine",
+      "ports": [
+        "8443:8443"
+      ],
+      "networks": [
+        "app-a"
+      ],
+      "env": {},
+      "command": "caddy reverse-proxy --from https://localhost:8443 --to frontend-a:3000 --internal-certs"
+    },
+    {
+      "name": "frontend-a",
+      "image": "build ./store-frontend",
+      "ports": [],
+      "networks": [
+        "app-a"
+      ],
+      "env": {},
+      "expose": [
+        "3000"
+      ]
+    },
+    {
+      "name": "backend-a",
+      "image": "build ./store-backend",
+      "ports": [],
+      "networks": [
+        "app-a",
+        "datos-a"
+      ],
+      "env": {
+        "CORS_ALLOWED_ORIGINS": "https://localhost:8443",
+        "APP_BRANCH_CODE": "SEDE-A",
+        "APP_BRANCH_NAME": "${SEDE_A_NAME:-Titon - Local A}",
+        "APP_BRANCH_RUC": "${SEDE_A_RUC}",
+        "APP_BRANCH_BUSINESS_NAME": "${SEDE_A_BUSINESS_NAME}",
+        "APP_BRANCH_INVOICE_SERIES": "F001",
+        "APP_BRANCH_RECEIPT_SERIES": "B001",
+        "APP_BRANCH_SALE_NOTE_SERIES": "NV01"
+      },
+      "expose": [
+        "8080"
+      ]
+    },
+    {
+      "name": "postgres-a",
+      "image": "postgres:18",
+      "ports": [],
+      "networks": [
+        "datos-a"
+      ],
+      "env": {}
+    },
+    {
+      "name": "redis-a",
+      "image": "redis:7-alpine",
+      "ports": [],
+      "networks": [
+        "datos-a"
+      ],
+      "env": {}
+    },
+    {
+      "name": "backup-a",
+      "image": "postgres:18",
+      "ports": [],
+      "networks": [
+        "datos-a"
+      ],
+      "env": {}
+    },
+    {
+      "name": "proxy-b",
+      "image": "caddy:2.8-alpine",
+      "ports": [
+        "9443:9443"
+      ],
+      "networks": [
+        "app-b"
+      ],
+      "env": {},
+      "command": "caddy reverse-proxy --from https://localhost:9443 --to frontend-b:3000 --internal-certs"
+    },
+    {
+      "name": "frontend-b",
+      "image": "build ./store-frontend",
+      "ports": [],
+      "networks": [
+        "app-b"
+      ],
+      "env": {},
+      "expose": [
+        "3000"
+      ]
+    },
+    {
+      "name": "backend-b",
+      "image": "build ./store-backend",
+      "ports": [],
+      "networks": [
+        "app-b",
+        "datos-b"
+      ],
+      "env": {
+        "CORS_ALLOWED_ORIGINS": "https://localhost:9443",
+        "APP_BRANCH_CODE": "SEDE-B",
+        "APP_BRANCH_NAME": "${SEDE_B_NAME:-Titon - Local B}",
+        "APP_BRANCH_RUC": "${SEDE_B_RUC}",
+        "APP_BRANCH_BUSINESS_NAME": "${SEDE_B_BUSINESS_NAME}",
+        "APP_BRANCH_INVOICE_SERIES": "F002",
+        "APP_BRANCH_RECEIPT_SERIES": "B002",
+        "APP_BRANCH_SALE_NOTE_SERIES": "NV02"
+      },
+      "expose": [
+        "8080"
+      ]
+    },
+    {
+      "name": "postgres-b",
+      "image": "postgres:18",
+      "ports": [],
+      "networks": [
+        "datos-b"
+      ],
+      "env": {}
+    },
+    {
+      "name": "redis-b",
+      "image": "redis:7-alpine",
+      "ports": [],
+      "networks": [
+        "datos-b"
+      ],
+      "env": {}
+    },
+    {
+      "name": "backup-b",
+      "image": "postgres:18",
+      "ports": [],
+      "networks": [
+        "datos-b"
+      ],
+      "env": {}
+    }
+  ],
+  "tests": [
+    {
+      "name": "ArchitectureRulesTest",
+      "path": "store-backend/src/test/java/com/yisus/store_backend/architecture/ArchitectureRulesTest.java",
+      "cases": [
+        "controllersDoNotAccessRepositoriesDirectly",
+        "internalControlRecordsNeverReachSunat",
+        "sunatPortIsOnlyUsedInsideVoucherModule"
+      ]
+    },
+    {
+      "name": "PeruDocumentValidatorTest",
+      "path": "store-backend/src/test/java/com/yisus/store_backend/common/PeruDocumentValidatorTest.java",
+      "cases": [
+        "validRucPassesCheckDigit",
+        "invalidRucIsRejected",
+        "dniHasEightDigits"
+      ]
+    },
+    {
+      "name": "FinancialGrowthTest",
+      "path": "store-backend/src/test/java/com/yisus/store_backend/report/FinancialGrowthTest.java",
+      "cases": [
+        "growthPercentAgainstPreviousPeriod"
+      ]
+    },
+    {
+      "name": "FiscalDispatchBackoffTest",
+      "path": "store-backend/src/test/java/com/yisus/store_backend/voucher/FiscalDispatchBackoffTest.java",
+      "cases": [
+        "backoffGrowsExponentiallyAndIsCapped"
+      ]
+    },
+    {
+      "name": "VoucherRulesTest",
+      "path": "store-backend/src/test/java/com/yisus/store_backend/voucher/VoucherRulesTest.java",
+      "cases": [
+        "igvIsSplitFromTaxInclusiveTotal",
+        "facturaRequiresValidRuc",
+        "boletaFrom700RequiresDni",
+        "saleNoteCanNeverBecomeAFiscalDocument"
+      ]
+    }
+  ]
+}

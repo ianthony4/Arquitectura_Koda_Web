@@ -1,0 +1,14 @@
+# Dependencias y builds
+node_modules
+dist
+*.tsbuildinfo
+
+# Guion de exposición (solo uso personal)
+guion/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode
+.idea

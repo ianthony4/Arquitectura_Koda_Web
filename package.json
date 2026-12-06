@@ -1,0 +1,31 @@
+{
+  "name": "arquitectura-koda-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Arquitectura final interactiva del Sistema Logístico Titon (SLT) · Grupo KODA · Hito 3",
+  "scripts": {
+    "sync": "node scripts/scan-code.mjs",
+    "predev": "node scripts/scan-code.mjs",
+    "dev": "vite",
+    "build": "node scripts/scan-code.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.3.6",
+    "framer-motion": "^11.11.17",
+    "html-to-image": "^1.11.11",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
